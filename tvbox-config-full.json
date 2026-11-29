@@ -488,10 +488,10 @@
       "group": "影视"
     },
     {
-      "key": "cms_api_zuidapi_com",
-      "name": "🎬最大资源",
+      "key": "cms_zuidazy_me",
+      "name": "🎬最大点播",
       "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "api": "https://zuidazy.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -499,10 +499,10 @@
       "group": "影视"
     },
     {
-      "key": "cms_zuidazy_me",
-      "name": "🎬最大点播",
+      "key": "cms_api_zuidapi_com",
+      "name": "🎬最大资源",
       "type": 1,
-      "api": "https://zuidazy.me/api.php/provide/vod",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
