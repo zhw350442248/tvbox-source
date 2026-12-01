@@ -180,6 +180,17 @@
       "group": "🔞18+"
     },
     {
+      "key": "cms_hsckzy_xyz",
+      "name": "🔞黄色仓库",
+      "type": 1,
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "🔞18+"
+    },
+    {
       "key": "cms_www_jingpinx_com",
       "name": "🔞精品资源",
       "type": 1,
@@ -261,17 +272,6 @@
       "name": "🔞 CK-资源",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "🔞18+"
-    },
-    {
-      "key": "cms_hsckzy_xyz",
-      "name": "🔞黄色仓库",
-      "type": 1,
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -510,17 +510,6 @@
       "group": "影视"
     },
     {
-      "key": "cms_xsd_sdzyapi_com",
-      "name": "🎬闪电资源",
-      "type": 1,
-      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "影视"
-    },
-    {
       "key": "cms_api_wujinapi_me",
       "name": "🎬无尽资源",
       "type": 1,
@@ -536,6 +525,17 @@
       "name": "🎬无尽影视",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "影视"
+    },
+    {
+      "key": "cms_xsd_sdzyapi_com",
+      "name": "🎬闪电资源",
+      "type": 1,
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
