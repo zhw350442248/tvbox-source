@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-03T20:17:19.807Z",
+  "built_at": "2026-12-05T02:00:28.087Z",
   "sources": [
     {
       "source": "hafrey1",
@@ -38,7 +38,7 @@
     }
   ],
   "merged": 83,
-  "alive": 54,
+  "alive": 56,
   "rows": [
     {
       "key": "iqiyizyapi.com",
@@ -46,7 +46,7 @@
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "detail": "https://iqiyizyapi.com",
       "ok": true,
-      "total": 71842,
+      "total": 71908,
       "note": "ok"
     },
     {
@@ -64,7 +64,7 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "detail": "https://mtzy.me",
       "ok": true,
-      "total": 154068,
+      "total": 154179,
       "note": "ok"
     },
     {
@@ -74,7 +74,7 @@
       "detail": "https://wolongzyw.com",
       "ok": false,
       "total": 0,
-      "note": "Unexpected token '<', \"<!-- 41680\"... is not valid JSON"
+      "note": "Unexpected token '<', \"<!-- 16562\"... is not valid JSON"
     },
     {
       "key": "ikunzy.com",
@@ -82,7 +82,7 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com",
       "ok": true,
-      "total": 67920,
+      "total": 67937,
       "note": "ok"
     },
     {
@@ -91,7 +91,7 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "detail": "http://caiji.dyttzyapi.com",
       "ok": true,
-      "total": 85430,
+      "total": 85451,
       "note": "ok"
     },
     {
@@ -100,7 +100,7 @@
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "detail": "https://www.maoyanzy.com",
       "ok": true,
-      "total": 34765,
+      "total": 34777,
       "note": "ok"
     },
     {
@@ -109,7 +109,7 @@
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "detail": "https://cj.lzcaiji.com",
       "ok": true,
-      "total": 166740,
+      "total": 166963,
       "note": "ok"
     },
     {
@@ -118,7 +118,7 @@
       "api": "https://360zy.com/api.php/provide/vod",
       "detail": "https://360zy.com",
       "ok": true,
-      "total": 76351,
+      "total": 76425,
       "note": "ok"
     },
     {
@@ -136,7 +136,7 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "detail": "https://www.moduzy.net",
       "ok": true,
-      "total": 92816,
+      "total": 92881,
       "note": "ok"
     },
     {
@@ -145,7 +145,7 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "detail": "https://cj.ffzyapi.com",
       "ok": true,
-      "total": 99421,
+      "total": 99439,
       "note": "ok"
     },
     {
@@ -154,7 +154,7 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": "https://bfzy.tv",
       "ok": true,
-      "total": 174170,
+      "total": 174308,
       "note": "ok"
     },
     {
@@ -163,7 +163,7 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "detail": "https://zuida.xyz",
       "ok": true,
-      "total": 126648,
+      "total": 126698,
       "note": "ok"
     },
     {
@@ -172,7 +172,7 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "detail": "https://wujinzy.com",
       "ok": true,
-      "total": 126544,
+      "total": 126626,
       "note": "ok"
     },
     {
@@ -181,7 +181,7 @@
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "detail": "https://xinlangapi.com",
       "ok": true,
-      "total": 119993,
+      "total": 120081,
       "note": "ok"
     },
     {
@@ -199,7 +199,7 @@
       "api": "https://subocaiji.com/api.php/provide/vod",
       "detail": "https://www.subozy.com",
       "ok": true,
-      "total": 119885,
+      "total": 119970,
       "note": "ok"
     },
     {
@@ -208,7 +208,7 @@
       "api": "https://jinyingzy.com/api.php/provide/vod",
       "detail": "https://jinyingzy.com",
       "ok": true,
-      "total": 119947,
+      "total": 120036,
       "note": "ok"
     },
     {
@@ -226,7 +226,7 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "detail": "https://www.ukuzy.com",
       "ok": true,
-      "total": 61598,
+      "total": 61659,
       "note": "ok"
     },
     {
@@ -234,9 +234,9 @@
       "name": "🎬光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com",
-      "ok": false,
-      "total": 0,
-      "note": "HTTP 403"
+      "ok": true,
+      "total": 120047,
+      "note": "ok"
     },
     {
       "key": "www.hongniuzy.com",
@@ -244,7 +244,7 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "detail": "https://www.hongniuzy.com",
       "ok": true,
-      "total": 119369,
+      "total": 119454,
       "note": "ok"
     },
     {
@@ -253,7 +253,7 @@
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "detail": "https://caiji.moduapi.cc",
       "ok": true,
-      "total": 92816,
+      "total": 92881,
       "note": "ok"
     },
     {
@@ -262,7 +262,7 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "detail": "https://www.ryzyw.com",
       "ok": true,
-      "total": 91341,
+      "total": 91423,
       "note": "ok"
     },
     {
@@ -271,7 +271,7 @@
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "detail": "https://www.haohuazy.com",
       "ok": true,
-      "total": 119052,
+      "total": 119137,
       "note": "ok"
     },
     {
@@ -298,7 +298,7 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod",
       "detail": "https://lzizy.net",
       "ok": true,
-      "total": 166740,
+      "total": 166963,
       "note": "ok"
     },
     {
@@ -307,7 +307,7 @@
       "api": "https://zuidazy.me/api.php/provide/vod",
       "detail": "https://zuidazy.co",
       "ok": true,
-      "total": 126648,
+      "total": 126698,
       "note": "ok"
     },
     {
@@ -316,7 +316,7 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "detail": "https://wujinzy.com",
       "ok": true,
-      "total": 126544,
+      "total": 126626,
       "note": "ok"
     },
     {
@@ -334,7 +334,7 @@
       "api": "https://api.yzzy-api.com/inc/apijson.php",
       "detail": "https://1080zyk4.com",
       "ok": true,
-      "total": 111115,
+      "total": 111158,
       "note": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "name": "🎬虎牙资源",
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "detail": "https://www.huyaapi.com",
-      "ok": false,
-      "total": 0,
-      "note": "HTTP 403"
+      "ok": true,
+      "total": 118971,
+      "note": "ok"
     },
     {
       "key": "yayazy3.com",
@@ -352,7 +352,7 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "detail": "https://yayazy3.com",
       "ok": true,
-      "total": 124709,
+      "total": 124762,
       "note": "ok"
     },
     {
@@ -361,7 +361,7 @@
       "api": "https://suoniapi.com/api.php/provide/vod",
       "detail": "https://suonizy.net",
       "ok": true,
-      "total": 150410,
+      "total": 150488,
       "note": "ok"
     },
     {
@@ -370,7 +370,7 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "detail": "https://kuaichezy.com",
       "ok": true,
-      "total": 128061,
+      "total": 128114,
       "note": "ok"
     },
     {
@@ -379,7 +379,7 @@
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "detail": "https://shandianzy.com",
       "ok": true,
-      "total": 126452,
+      "total": 126505,
       "note": "ok"
     },
     {
@@ -397,7 +397,7 @@
       "api": "https://91md.me/api.php/provide/vod",
       "detail": "https://91md.me",
       "ok": true,
-      "total": 41924,
+      "total": 41974,
       "note": "ok"
     },
     {
@@ -406,7 +406,7 @@
       "api": "https://155api.com/api.php/provide/vod",
       "detail": "https://155zy2.com",
       "ok": true,
-      "total": 195019,
+      "total": 195097,
       "note": "ok"
     },
     {
@@ -415,7 +415,7 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "detail": "https://apiyutu.com",
       "ok": true,
-      "total": 229720,
+      "total": 229907,
       "note": "ok"
     },
     {
@@ -424,7 +424,7 @@
       "api": "http://fhapi9.com/api.php/provide/vod",
       "detail": "http://fhapi9.com",
       "ok": true,
-      "total": 240171,
+      "total": 240249,
       "note": "ok"
     },
     {
@@ -433,7 +433,7 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "detail": "https://apilsbzy1.com",
       "ok": true,
-      "total": 229720,
+      "total": 229907,
       "note": "ok"
     },
     {
@@ -442,7 +442,7 @@
       "api": "https://api.xiaojizy.live/provide/vod",
       "detail": "https://xiaojizy.live",
       "ok": true,
-      "total": 85821,
+      "total": 85871,
       "note": "ok"
     },
     {
@@ -451,7 +451,7 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "detail": "https://hsckzy.xyz",
       "ok": true,
-      "total": 71727,
+      "total": 71813,
       "note": "ok"
     },
     {
@@ -460,7 +460,7 @@
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "detail": "https://apidanaizi.com",
       "ok": true,
-      "total": 147246,
+      "total": 147343,
       "note": "ok"
     },
     {
@@ -478,7 +478,7 @@
       "api": "https://lbapi9.com/api.php/provide/vod",
       "detail": "https://lbapi9.com",
       "ok": true,
-      "total": 341662,
+      "total": 341810,
       "note": "ok"
     },
     {
@@ -487,7 +487,7 @@
       "api": "https://Naixxzy.com/api.php/provide/vod",
       "detail": "https://Naixxzy.com",
       "ok": true,
-      "total": 185329,
+      "total": 185428,
       "note": "ok"
     },
     {
@@ -496,7 +496,7 @@
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
       "detail": "https://slapibf.com",
       "ok": true,
-      "total": 266790,
+      "total": 266942,
       "note": "ok"
     },
     {
@@ -505,7 +505,7 @@
       "api": "https://apilj.com/api.php/provide/vod",
       "detail": "https://apilj.com",
       "ok": true,
-      "total": 234661,
+      "total": 234739,
       "note": "ok"
     },
     {
@@ -514,7 +514,7 @@
       "api": "https://shayuapi.com/api.php/provide/vod",
       "detail": "https://shayuapi.com",
       "ok": true,
-      "total": 293215,
+      "total": 293366,
       "note": "ok"
     },
     {
@@ -523,7 +523,7 @@
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "detail": "https://doudouzy.com",
       "ok": true,
-      "total": 58459,
+      "total": 58522,
       "note": "ok"
     },
     {
@@ -532,7 +532,7 @@
       "api": "https://api.ddapi.cc/api.php/provide/vod",
       "detail": "https://didizy.com",
       "ok": true,
-      "total": 47779,
+      "total": 47842,
       "note": "ok"
     },
     {
@@ -541,7 +541,7 @@
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "detail": "https://heiliaozy.cc",
       "ok": true,
-      "total": 105478,
+      "total": 105541,
       "note": "ok"
     },
     {
@@ -550,7 +550,7 @@
       "api": "https://thzy1.me/api.php/provide/vod",
       "detail": "https://thzy8.me",
       "ok": true,
-      "total": 155537,
+      "total": 155717,
       "note": "ok"
     },
     {
@@ -559,7 +559,7 @@
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "detail": "https://www.jingpinx.com",
       "ok": true,
-      "total": 70211,
+      "total": 70385,
       "note": "ok"
     },
     {
@@ -568,7 +568,7 @@
       "api": "https://ckzy.me/api.php/provide/vod",
       "detail": "https://ckzy.me",
       "ok": true,
-      "total": 7725,
+      "total": 7728,
       "note": "ok"
     },
     {
@@ -658,7 +658,7 @@
       "api": "https://aosikazy.com/api.php/provide/vod",
       "detail": "https://aosikazy.com",
       "ok": true,
-      "total": 221718,
+      "total": 221815,
       "note": "ok"
     },
     {
@@ -667,7 +667,7 @@
       "api": "https://tyyszy.com/api.php/provide/vod",
       "detail": "https://tyyszy.com",
       "ok": true,
-      "total": 77976,
+      "total": 78031,
       "note": "ok"
     },
     {
@@ -677,7 +677,7 @@
       "detail": "https://collect.wolongzyw.com",
       "ok": false,
       "total": 0,
-      "note": "Unexpected token '<', \"<!-- 64905\"... is not valid JSON"
+      "note": "Unexpected token '<', \"<!-- 34160\"... is not valid JSON"
     },
     {
       "key": "zy.sh0o.cn",
@@ -694,7 +694,7 @@
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "detail": "http://154.219.117.232:9981",
       "ok": true,
-      "total": 65746,
+      "total": 65801,
       "note": "ok"
     },
     {
@@ -740,7 +740,7 @@
       "detail": "https://www.yyzywcj.com",
       "ok": false,
       "total": 0,
-      "note": "socket hang up"
+      "note": "write EPROTO C08C4BD016730000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
     },
     {
       "key": "api.sexnguon.com",
