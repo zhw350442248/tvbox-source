@@ -169,17 +169,6 @@
       "group": "🔞18+"
     },
     {
-      "key": "cms_hsckzy_xyz",
-      "name": "🔞黄色仓库",
-      "type": 1,
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "🔞18+"
-    },
-    {
       "key": "cms_www_jingpinx_com",
       "name": "🔞精品资源",
       "type": 1,
@@ -261,6 +250,17 @@
       "name": "🔞 CK-资源",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "🔞18+"
+    },
+    {
+      "key": "cms_hsckzy_xyz",
+      "name": "🔞黄色仓库",
+      "type": 1,
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
