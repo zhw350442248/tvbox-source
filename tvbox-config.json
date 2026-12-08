@@ -334,28 +334,6 @@
       "group": "影视"
     },
     {
-      "key": "cms_api_zuidapi_com",
-      "name": "🎬最大资源",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "影视"
-    },
-    {
-      "key": "cms_zuidazy_me",
-      "name": "🎬最大点播",
-      "type": 1,
-      "api": "https://zuidazy.me/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "影视"
-    },
-    {
       "key": "cms_api_wujinapi_me",
       "name": "🎬无尽资源",
       "type": 1,
@@ -371,6 +349,28 @@
       "name": "🎬无尽影视",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "影视"
+    },
+    {
+      "key": "cms_api_zuidapi_com",
+      "name": "🎬最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "影视"
+    },
+    {
+      "key": "cms_zuidazy_me",
+      "name": "🎬最大点播",
+      "type": 1,
+      "api": "https://zuidazy.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
