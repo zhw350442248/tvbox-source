@@ -147,17 +147,6 @@
       "group": "🔞18+"
     },
     {
-      "key": "cms_api_souavzy_vip",
-      "name": "🔞souavZY",
-      "type": 1,
-      "api": "https://api.souavzy.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "🔞18+"
-    },
-    {
       "key": "cms_www_heiliaozyapi_com",
       "name": "🔞黑料资源",
       "type": 1,
@@ -272,6 +261,17 @@
       "name": "🔞 CK-资源",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "🔞18+"
+    },
+    {
+      "key": "cms_api_souavzyw_net",
+      "name": "🔞souavZY",
+      "type": 1,
+      "api": "https://api.souavzyw.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
