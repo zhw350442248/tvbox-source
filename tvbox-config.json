@@ -103,6 +103,17 @@
       "group": "🔞18+"
     },
     {
+      "key": "cms_naixxzy_com",
+      "name": "🔞奶香资源",
+      "type": 1,
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "🔞18+"
+    },
+    {
       "key": "cms_thzy1_me",
       "name": "🔞桃花资源",
       "type": 1,
