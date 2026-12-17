@@ -147,17 +147,6 @@
       "group": "🔞18+"
     },
     {
-      "key": "cms_api_souavzy_vip",
-      "name": "🔞souavZY",
-      "type": 1,
-      "api": "https://api.souavzy.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "🔞18+"
-    },
-    {
       "key": "cms_www_heiliaozyapi_com",
       "name": "🔞黑料资源",
       "type": 1,
@@ -173,6 +162,17 @@
       "name": "🔞小鸡资源",
       "type": 1,
       "api": "https://api.xiaojizy.live/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "🔞18+"
+    },
+    {
+      "key": "cms_hsckzy_xyz",
+      "name": "🔞黄色仓库",
+      "type": 1,
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -268,10 +268,10 @@
       "group": "🔞18+"
     },
     {
-      "key": "cms_hsckzy_xyz",
-      "name": "🔞黄色仓库",
+      "key": "cms_api_souavzyw_net",
+      "name": "🔞souavZY",
       "type": 1,
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "api": "https://api.souavzyw.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -631,6 +631,17 @@
       "group": "影视"
     },
     {
+      "key": "cms_jszyapi_com",
+      "name": "🎬极速资源",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "group": "影视"
+    },
+    {
       "key": "cms_api_yzzy_api_com",
       "name": "🎬优质资源",
       "type": 1,
@@ -789,17 +800,6 @@
       "name": "🎬卧龙资源",
       "type": 1,
       "api": "https://wolongzyw.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "",
-      "group": "影视"
-    },
-    {
-      "key": "cms_jszyapi_com",
-      "name": "🎬极速资源",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
